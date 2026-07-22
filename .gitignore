@@ -1,23 +1,4 @@
-# Configuración privada
-config/*.php
-
-# Base de datos local
-database/*.sql
-database/*.db
-
-# Archivos del servidor
 .env
-
-# Logs
 *.log
-
-# Temporales
-*.tmp
-
-# IDE
 .vscode/
 .idea/
-
-# Sistema Windows
-Thumbs.db
-Desktop.ini
